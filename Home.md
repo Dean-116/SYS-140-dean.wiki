@@ -2,4 +2,4 @@ This week I learned how binary counting works. (e.x. the first number is 1, then
 
 I also learned a bit more about how computers worked such as how memory spins around on a disk and information can be saved on multiple parts of the disk which is why memory can be slow and why it needs to do a circle to read the magnetic information. I also learned a bit more about RAM and Cache memory. 
 
-I then set up the virtual machine by logging into VMware and started messing around with that software. 
+I then set up the virtual machine by logging into VMware and started working around with that software. 
