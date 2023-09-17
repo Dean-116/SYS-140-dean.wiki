@@ -1,0 +1,1 @@
+For this homework I had to define some terms. Most of these terms were review from this week and what we learned. Most of these I remembered but others I had to get a reminder such as ECC modules which are to prevent corrupt data and I also needed a reminder of what determines if a mother board can handle faster memory chips. 
