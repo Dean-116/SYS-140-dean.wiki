@@ -1,0 +1,1 @@
+I did a homework to define terms used with storage. I learned what portioning was in storage techniques. I also learned what fault tolerance was. Then I had to identify two cables, one I already knew which was the sata cable. The other I was not certain on and believe I figured it was the ide cable but I saw some that also looked similar so I am not certain.  
