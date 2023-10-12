@@ -1,0 +1,1 @@
+The first part of the lab showed me how to find what was assigned to each port address. Then it showed me how to make a graph with two selected things for it to graph, such as CPU usage time and CPU performance. The last thing the lab taught me was how to do a in-depth performance check of your pc. 
