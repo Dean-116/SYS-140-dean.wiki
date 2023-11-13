@@ -1,0 +1,3 @@
+The tool used for this lab was called FLS. This tool was used to look through the data of files on your computer. It could find basic data of a file and deleted data of files. It can also sometimes recover hidden/deleted data on a file. It can also show if a file is lying about the type, such as if it says it is an .mp3 but is actually a word document. 
+
+I used this tool throughout the lab on a file. Using it I found a hidden jpg and mp3 video in the file. Then I used it to find that an mp3 file was lying about its file type and was a word document. This tool shows the possibility of recovering deleted files, and how you can not always recover the full file if something is deleted.
